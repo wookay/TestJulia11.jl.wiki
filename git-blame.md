@@ -1,4 +1,4 @@
-```sh
+```shell
 $ xcodebuild -version
 Xcode 13.0
 Build version 13A233
