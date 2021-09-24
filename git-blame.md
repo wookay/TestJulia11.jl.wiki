@@ -8,3 +8,11 @@ $ git blame -sl VERSION
 ```
 
 
+```
+$ xcodebuild -version
+Xcode 12.4
+Build version 12D4e
+
+$ git blame -sl VERSION
+1fd46e6251b7e8fd60559ed513144efdbb69cb7c 1) 1.8.0-DEV
+```
